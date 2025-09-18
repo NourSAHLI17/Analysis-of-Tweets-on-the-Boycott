@@ -47,6 +47,3 @@ The goal is to provide **actionable insights** into public opinion and its evolu
 - **Time Series Models** (statsmodels, ARIMA, Prophet, etc.) → Temporal insights  
 - **Matplotlib / Seaborn** → Visualization  
 
-
-👩‍💻 Authors: *Your Name(s)*  
-📅 Date: *Month, Year*  
